@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Related Posts for WordPress\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/related-posts-for-wp\n"
-"POT-Creation-Date: 2026-10-11T18:23:08+00:00\n"
+"POT-Creation-Date: 2026-10-14T17:38:55+00:00\n"
 "PO-Revision-Date: 2017-09-06 17:23+0000\n"
 "Last-Translator: Barry Kooij <mail@barrykooij.nl>\n"
 "Language-Team: Dutch (Netherlands) (http://www.transifex.com/barrykooijplugins/related-posts-for-wordpress/language/nl_NL/)\n"
@@ -48,9 +48,18 @@ msgid "Related Posts for WordPress needs PHP %1$s and WordPress %2$s or newer. I
 msgstr "Related Posts for WordPress heeft PHP %1$s en WordPress %2$s of nieuwer nodig. De plugin werkt niet op deze site totdat ze zijn bijgewerkt."
 
 #. translators: 1: link opening tag, 2: link closing tag
-#: related-posts-for-wp.php:89
+#: related-posts-for-wp.php:96
 msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. Please %1$supdate Premium%2$s. Until then, your current version of Premium keeps working on its own."
 msgstr "Related Posts for WordPress 3.0 werkt samen met Related Posts for WordPress Premium 3.0. %1$sWerk Premium bij%2$s. Tot die tijd blijft je huidige versie van Premium op zichzelf werken."
+
+#. translators: 1: link opening tag to the customer's account, 2: link closing tag, 3: link opening tag to the screen that uploads a plugin, 4: link closing tag
+#: related-posts-for-wp.php:103
+msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. WordPress only offers the update of Premium while its license is activated, so please download Premium 3.0 from %1$syour account%2$s and %3$supload it%4$s. Until then, your current version of Premium keeps working on its own."
+msgstr "Related Posts for WordPress 3.0 werkt samen met Related Posts for WordPress Premium 3.0. WordPress biedt de update van Premium alleen aan zolang de licentie geactiveerd is, dus download Premium 3.0 via %1$sje account%2$s en %3$supload het%4$s. Tot die tijd blijft je huidige versie van Premium op zichzelf werken."
+
+#: related-posts-for-wp.php:109
+msgid "How to update Premium"
+msgstr "Zo werk je Premium bij"
 
 #: src/Admin/App/Assets.php:106
 msgid "The settings screen of Related Posts for WordPress is missing its scripts. Run npm run build in the plugin folder."
@@ -770,8 +779,8 @@ msgid "Rebuild everything"
 msgstr "Alles opnieuw opbouwen"
 
 #: assets/build/admin/index.js:25
-msgid "Start over: remove every related post link, also the links you added by hand, read all posts again and link them. Your posts themselves are never touched."
-msgstr "Begin opnieuw: verwijder elke koppeling naar gerelateerde berichten, ook de koppelingen die je zelf hebt toegevoegd, lees alle berichten opnieuw en koppel ze. Je berichten zelf blijven altijd onaangeroerd."
+msgid "Start over: remove the automatic related post links, read all posts again and link them. Links you added by hand stay, and your posts themselves are never touched."
+msgstr "Begin opnieuw: verwijder de automatische koppelingen naar gerelateerde berichten, lees alle berichten opnieuw en koppel ze. Koppelingen die je zelf hebt toegevoegd blijven bestaan, en je berichten zelf blijven altijd onaangeroerd."
 
 #: assets/build/admin/index.js:25
 msgid "Rebuild everything?"
@@ -786,5 +795,5 @@ msgid "Keep my links"
 msgstr "Mijn koppelingen behouden"
 
 #: assets/build/admin/index.js:25
-msgid "Every related post link is removed, including the links you added by hand. This can not be undone."
-msgstr "Elke koppeling naar gerelateerde berichten wordt verwijderd, ook de koppelingen die je zelf hebt toegevoegd. Dit kan niet ongedaan worden gemaakt."
+msgid "The automatic related post links of every post type are removed, and all posts are read and linked again. Links you added by hand stay."
+msgstr "De automatische koppelingen naar gerelateerde berichten van elk berichttype worden verwijderd, en alle berichten worden opnieuw gelezen en gekoppeld. Koppelingen die je zelf hebt toegevoegd, blijven bestaan."

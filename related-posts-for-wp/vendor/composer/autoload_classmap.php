@@ -19,6 +19,7 @@ return array(
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Notices\\Playground' => $baseDir . '/src/Admin/Notices/Playground.php',
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Notices\\Review' => $baseDir . '/src/Admin/Notices/Review.php',
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\PluginLinks' => $baseDir . '/src/Admin/PluginLinks.php',
+    'LV2\\WordPress\\RelatedPostsForWP\\Admin\\PostAccess' => $baseDir . '/src/Admin/PostAccess.php',
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Settings\\Fields' => $baseDir . '/src/Admin/Settings/Fields.php',
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Settings\\Page' => $baseDir . '/src/Admin/Settings/Page.php',
     'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Wizard\\Page' => $baseDir . '/src/Admin/Wizard/Page.php',

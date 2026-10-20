@@ -34,6 +34,7 @@ class ComposerStaticInit595ec174774ce900c041164065f45c04
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Notices\\Playground' => __DIR__ . '/../..' . '/src/Admin/Notices/Playground.php',
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Notices\\Review' => __DIR__ . '/../..' . '/src/Admin/Notices/Review.php',
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\PluginLinks' => __DIR__ . '/../..' . '/src/Admin/PluginLinks.php',
+        'LV2\\WordPress\\RelatedPostsForWP\\Admin\\PostAccess' => __DIR__ . '/../..' . '/src/Admin/PostAccess.php',
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Settings\\Fields' => __DIR__ . '/../..' . '/src/Admin/Settings/Fields.php',
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Settings\\Page' => __DIR__ . '/../..' . '/src/Admin/Settings/Page.php',
         'LV2\\WordPress\\RelatedPostsForWP\\Admin\\Wizard\\Page' => __DIR__ . '/../..' . '/src/Admin/Wizard/Page.php',

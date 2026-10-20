@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Related Posts for WordPress\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/related-posts-for-wp\n"
-"POT-Creation-Date: 2026-10-11T18:23:08+00:00\n"
+"POT-Creation-Date: 2026-10-14T17:38:55+00:00\n"
 "PO-Revision-Date: 2017-09-06 17:20+0000\n"
 "Last-Translator: Barry Kooij <mail@barrykooij.nl>\n"
 "Language-Team: Ukrainian (Ukraine) (http://www.transifex.com/barrykooijplugins/related-posts-for-wordpress/language/uk_UA/)\n"
@@ -47,9 +47,18 @@ msgid "Related Posts for WordPress needs PHP %1$s and WordPress %2$s or newer. I
 msgstr "Related Posts for WordPress потребує PHP %1$s і WordPress %2$s або новіших версій. Плагін не працюватиме на цьому сайті, доки їх не буде оновлено."
 
 #. translators: 1: link opening tag, 2: link closing tag
-#: related-posts-for-wp.php:89
+#: related-posts-for-wp.php:96
 msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. Please %1$supdate Premium%2$s. Until then, your current version of Premium keeps working on its own."
 msgstr "Related Posts for WordPress 3.0 працює разом із Related Posts for WordPress Premium 3.0. Будь ласка, %1$sоновіть Premium%2$s. До того часу ваша поточна версія Premium працюватиме самостійно."
+
+#. translators: 1: link opening tag to the customer's account, 2: link closing tag, 3: link opening tag to the screen that uploads a plugin, 4: link closing tag
+#: related-posts-for-wp.php:103
+msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. WordPress only offers the update of Premium while its license is activated, so please download Premium 3.0 from %1$syour account%2$s and %3$supload it%4$s. Until then, your current version of Premium keeps working on its own."
+msgstr "Related Posts for WordPress 3.0 працює разом із Related Posts for WordPress Premium 3.0. WordPress пропонує оновлення Premium, лише поки його ліцензію активовано, тому завантажте Premium 3.0 зі %1$sсвого облікового запису%2$s і %3$sвстановіть його%4$s. До того часу ваша поточна версія Premium працюватиме самостійно."
+
+#: related-posts-for-wp.php:109
+msgid "How to update Premium"
+msgstr "Як оновити Premium"
 
 #: src/Admin/App/Assets.php:106
 msgid "The settings screen of Related Posts for WordPress is missing its scripts. Run npm run build in the plugin folder."
@@ -770,8 +779,8 @@ msgid "Rebuild everything"
 msgstr "Перебудувати все"
 
 #: assets/build/admin/index.js:25
-msgid "Start over: remove every related post link, also the links you added by hand, read all posts again and link them. Your posts themselves are never touched."
-msgstr "Почати з нуля: видалити всі зв'язки схожих записів, зокрема додані вручну, знову прочитати всі записи й пов'язати їх. Самі записи ніколи не змінюються."
+msgid "Start over: remove the automatic related post links, read all posts again and link them. Links you added by hand stay, and your posts themselves are never touched."
+msgstr "Почати з нуля: видалити автоматичні зв'язки схожих записів, знову прочитати всі записи й пов'язати їх. Зв'язки, додані вручну, залишаться, а самі записи ніколи не змінюються."
 
 #: assets/build/admin/index.js:25
 msgid "Rebuild everything?"
@@ -786,5 +795,5 @@ msgid "Keep my links"
 msgstr "Залишити мої зв'язки"
 
 #: assets/build/admin/index.js:25
-msgid "Every related post link is removed, including the links you added by hand. This can not be undone."
-msgstr "Усі зв'язки схожих записів буде видалено, зокрема додані вручну. Цю дію неможливо скасувати."
+msgid "The automatic related post links of every post type are removed, and all posts are read and linked again. Links you added by hand stay."
+msgstr "Автоматичні зв'язки схожих записів для всіх типів записів буде видалено, а всі записи буде знову прочитано й пов'язано. Зв'язки, додані вручну, залишаться."

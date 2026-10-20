@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Related Posts for WordPress\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/related-posts-for-wp\n"
-"POT-Creation-Date: 2026-10-11T18:23:08+00:00\n"
+"POT-Creation-Date: 2026-10-14T17:38:55+00:00\n"
 "PO-Revision-Date: 2017-09-06 17:20+0000\n"
 "Last-Translator: Barry Kooij <mail@barrykooij.nl>\n"
 "Language-Team: Swedish (Sweden) (http://www.transifex.com/barrykooijplugins/related-posts-for-wordpress/language/sv_SE/)\n"
@@ -49,9 +49,18 @@ msgid "Related Posts for WordPress needs PHP %1$s and WordPress %2$s or newer. I
 msgstr "Related Posts for WordPress kräver PHP %1$s och WordPress %2$s eller senare. Tillägget körs inte på den här webbplatsen förrän de har uppdaterats."
 
 #. translators: 1: link opening tag, 2: link closing tag
-#: related-posts-for-wp.php:89
+#: related-posts-for-wp.php:96
 msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. Please %1$supdate Premium%2$s. Until then, your current version of Premium keeps working on its own."
 msgstr "Related Posts for WordPress 3.0 fungerar tillsammans med Related Posts for WordPress Premium 3.0. %1$sUppdatera Premium%2$s. Till dess fortsätter din nuvarande version av Premium att fungera på egen hand."
+
+#. translators: 1: link opening tag to the customer's account, 2: link closing tag, 3: link opening tag to the screen that uploads a plugin, 4: link closing tag
+#: related-posts-for-wp.php:103
+msgid "Related Posts for WordPress 3.0 works together with Related Posts for WordPress Premium 3.0. WordPress only offers the update of Premium while its license is activated, so please download Premium 3.0 from %1$syour account%2$s and %3$supload it%4$s. Until then, your current version of Premium keeps working on its own."
+msgstr "Related Posts for WordPress 3.0 fungerar tillsammans med Related Posts for WordPress Premium 3.0. WordPress erbjuder bara uppdateringen av Premium medan dess licens är aktiverad, så ladda ner Premium 3.0 från %1$sditt konto%2$s och %3$sladda upp det%4$s. Till dess fortsätter din nuvarande version av Premium att fungera på egen hand."
+
+#: related-posts-for-wp.php:109
+msgid "How to update Premium"
+msgstr "Så uppdaterar du Premium"
 
 #: src/Admin/App/Assets.php:106
 msgid "The settings screen of Related Posts for WordPress is missing its scripts. Run npm run build in the plugin folder."
@@ -771,8 +780,8 @@ msgid "Rebuild everything"
 msgstr "Bygg om allt"
 
 #: assets/build/admin/index.js:25
-msgid "Start over: remove every related post link, also the links you added by hand, read all posts again and link them. Your posts themselves are never touched."
-msgstr "Börja om: ta bort alla länkar till relaterade inlägg, även dem du har lagt till manuellt, läs in alla inlägg igen och länka dem. Själva inläggen påverkas aldrig."
+msgid "Start over: remove the automatic related post links, read all posts again and link them. Links you added by hand stay, and your posts themselves are never touched."
+msgstr "Börja om: ta bort de automatiska länkarna till relaterade inlägg, läs in alla inlägg igen och länka dem. Länkar som du har lagt till manuellt finns kvar, och själva inläggen påverkas aldrig."
 
 #: assets/build/admin/index.js:25
 msgid "Rebuild everything?"
@@ -787,5 +796,5 @@ msgid "Keep my links"
 msgstr "Behåll mina länkar"
 
 #: assets/build/admin/index.js:25
-msgid "Every related post link is removed, including the links you added by hand. This can not be undone."
-msgstr "Alla länkar till relaterade inlägg tas bort, även dem du har lagt till manuellt. Detta kan inte ångras."
+msgid "The automatic related post links of every post type are removed, and all posts are read and linked again. Links you added by hand stay."
+msgstr "De automatiska länkarna till relaterade inlägg för alla inläggstyper tas bort, och alla inlägg läses in och länkas igen. Länkar som du har lagt till manuellt finns kvar."
