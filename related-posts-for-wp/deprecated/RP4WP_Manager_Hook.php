@@ -29,14 +29,14 @@ class RP4WP_Manager_Hook {
 	/**
 	 * The hooks loaded by load_hook(), by class name.
 	 *
-	 * @var array<string, RP4WP_Hook>
+	 * @var array<string, object> Instances of RP4WP_Hook subclasses.
 	 */
 	private static $hooks = array();
 
 	/**
 	 * Constructor.
 	 *
-	 * @param array $action_names The hooks to load, like "frontend_css".
+	 * @param string[] $action_names The hooks to load, like "frontend_css".
 	 */
 	public function __construct( array $action_names ) {
 		Deprecation::class_used( __CLASS__, LegacyHooks::class );

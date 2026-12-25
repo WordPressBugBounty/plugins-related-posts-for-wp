@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'never5/related-posts-for-wp',
-        'pretty_version' => '3.0.1',
-        'version' => '3.0.1.0',
-        'reference' => 'a8bb6489a68931e3ab6efe720b5e53b5a3c7efeb',
+        'pretty_version' => '3.1.0',
+        'version' => '3.1.0.0',
+        'reference' => '1878b2f1198d41280db9b9935bd1c20767aaa57d',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'never5/related-posts-for-wp' => array(
-            'pretty_version' => '3.0.1',
-            'version' => '3.0.1.0',
-            'reference' => 'a8bb6489a68931e3ab6efe720b5e53b5a3c7efeb',
+            'pretty_version' => '3.1.0',
+            'version' => '3.1.0.0',
+            'reference' => '1878b2f1198d41280db9b9935bd1c20767aaa57d',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

@@ -9,7 +9,7 @@
  * Plugin Name:       Related Posts for WordPress
  * Plugin URI:        http://www.relatedpostsforwp.com/
  * Description:       Related Posts for WordPress, the best way to display related posts in WordPress.
- * Version:           3.0.1
+ * Version:           3.1.0
  * Author:            Never5
  * Author URI:        http://www.never5.com/
  * Requires at least: 6.8
@@ -79,7 +79,7 @@ function rp4wp_requirements_notice() {
  * @return void
  */
 function rp4wp_premium_update_notice() {
-	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+	$screen         = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 	$update_screens = array( 'dashboard', 'plugins', 'update-core', 'dashboard-network', 'plugins-network', 'update-core-network' );
 
 	if ( ! current_user_can( 'update_plugins' ) || null === $screen || ! in_array( $screen->id, $update_screens, true ) ) {

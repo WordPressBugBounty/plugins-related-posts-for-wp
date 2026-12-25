@@ -17,6 +17,11 @@ namespace LV2\WordPress\RelatedPostsForWP\Database;
  * up() returns true when it is done. A migration that converts much data works in slices: it keeps its place in a
  * cursor, returns false when time_left() says the slice is over, and is called again, in the same request or a later
  * one, until it returns true. down() undoes up(); a migration that can't restore something says so in description().
+ *
+ * A migration that changes how related posts are found asks for the update job with
+ * `\LV2\WordPress\RelatedPostsForWP\Install\Update::request()`: `read` when the words of every post must be read
+ * again, `weigh` when only their weights change, `relink` when posts must be linked again. The job starts after the
+ * migrations, so every post keeps its related posts until it gets its new ones.
  */
 abstract class Migration {
 
@@ -157,8 +162,8 @@ abstract class Migration {
 	 * @return bool
 	 */
 	protected function has_index( string $table, string $index ): bool {
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery,WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Schema check; table names can't be placeholders.
-		return null !== $this->db->get_var( $this->db->prepare( "SHOW INDEX FROM `{$table}` WHERE Key_name = %s", $index ) );
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- Schema check.
+		return null !== $this->db->get_var( $this->db->prepare( 'SHOW INDEX FROM %i WHERE Key_name = %s', $table, $index ) );
 	}
 
 	/**
@@ -170,8 +175,8 @@ abstract class Migration {
 	 * @return bool
 	 */
 	protected function has_column( string $table, string $column ): bool {
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery,WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Schema check; table names can't be placeholders.
-		return null !== $this->db->get_var( $this->db->prepare( "SHOW COLUMNS FROM `{$table}` LIKE %s", $column ) );
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- Schema check.
+		return null !== $this->db->get_var( $this->db->prepare( 'SHOW COLUMNS FROM %i LIKE %s', $table, $column ) );
 	}
 
 	/**
@@ -209,15 +214,15 @@ abstract class Migration {
 	/**
 	 * A value the migration keeps between its slices, such as the last ID it converted.
 	 *
-	 * @param string $key     The key.
-	 * @param mixed  $default What to return when there is none.
+	 * @param string $key      The key.
+	 * @param mixed  $fallback What to return when there is none.
 	 *
 	 * @return mixed
 	 */
-	protected function cursor( string $key, $default = 0 ) {
+	protected function cursor( string $key, $fallback = 0 ) {
 		$cursors = get_option( $this->cursor_option(), [] );
 
-		return is_array( $cursors ) && array_key_exists( $key, $cursors ) ? $cursors[ $key ] : $default;
+		return is_array( $cursors ) && array_key_exists( $key, $cursors ) ? $cursors[ $key ] : $fallback;
 	}
 
 	/**

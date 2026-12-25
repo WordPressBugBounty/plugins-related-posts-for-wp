@@ -29,14 +29,14 @@ class RP4WP_Manager_Filter {
 	/**
 	 * The filters loaded by load_filter(), by class name.
 	 *
-	 * @var array<string, RP4WP_Filter>
+	 * @var array<string, object> Instances of RP4WP_Filter subclasses.
 	 */
 	private static $filters = array();
 
 	/**
 	 * Constructor.
 	 *
-	 * @param array $filter_names The filters to load, like "after_post".
+	 * @param string[] $filter_names The filters to load, like "after_post".
 	 */
 	public function __construct( array $filter_names ) {
 		Deprecation::class_used( __CLASS__, LegacyHooks::class );
